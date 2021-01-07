@@ -1,7 +1,12 @@
 # Fusion 360(個人・趣味用)
 入手先: [個人用 Fusion 360](https://www.autodesk.co.jp/products/fusion-360/personal)
 
-メモ: 様々な利用制限があるが、3Dプリンターで遊ぶ分には困らないと聞いてる。なので、まずはこれをインストールした。
+様々な利用制限があるが、3Dプリンターで遊ぶ分には困らないと聞いてる。なので、まずはこれをインストールした。
+
+Fusion 360の習熟については以下のページをおすすめされた。
+* [生活で役立つ 3D プリントの事例と学び方の紹介 / Fusion 360 と学習方法](https://www.zopfco.de/entry/2020/12/19/212202#Fusion-360-%E3%81%A8%E5%AD%A6%E7%BF%92%E6%96%B9%E6%B3%95)
+この中で紹介されている「『Fusion 360 で CAD 設計を覚えよう』シリーズ」が良いらしい。本体サイトが消失していて、PDFがリンクされているのでダウンロードしておいた。
+これを読みながらFusion 360に慣れていこうと思う。
 
 # OpenSCAD
 web site: [OpenSCAD](https://www.openscad.org/index.html)
